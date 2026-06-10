@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | PARLOUR Luxury Salon & Spa</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            text-align: center;
+        }
+        .about-image {
+            width: 100%;
+            height: 600px;
+            object-fit: cover;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+        }
+        .about-image-wrapper {
+            position: relative;
+            padding: 20px;
+        }
+        .about-image-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 80%;
+            height: 80%;
+            border: 2px solid var(--color-primary);
+            z-index: -1;
+        }
+        .value-card {
+            padding: 40px;
+            background: var(--color-white);
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            height: 100%;
+            transition: var(--transition-smooth);
+        }
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+        }
+        .value-icon {
+            font-size: 2.5rem;
+            color: var(--color-primary);
+            margin-bottom: 20px;
+        }
+    </style>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="images/logo.svg" alt="Parlour Logo" style="height: 35px; margin-right: 10px;">PARLOUR<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-gold" href="contact.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <span class="subheading text-center">Our Story</span>
+            <h1>The PARLOUR Legacy</h1>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <div class="about-image-wrapper">
+                        <img src="images/hero.png" alt="Salon Interior" class="about-image">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <span class="subheading">Since 2011</span>
+                    <h2 class="mb-4">Redefining Luxury Beauty in India</h2>
+                    <p class="mb-4">Founded with a vision to bring international standards of beauty and wellness to the Indian market, PARLOUR has grown from a boutique salon into a premier luxury destination.</p>
+                    <p class="mb-4">Our philosophy is simple: Beauty is an experience, not a chore. From the moment you step through our doors, you are immersed in an environment of complete tranquility and opulent care.</p>
+                    <p>We pride ourselves on continuously educating our expert staff in the latest global techniques, ensuring that every service we offer is nothing short of exceptional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="section-padding" style="background-color: var(--color-bg);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="subheading">What Drives Us</span>
+                <h2>Our Core Values</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-gem value-icon"></i>
+                        <h3>Excellence</h3>
+                        <p>We never compromise on quality. From our premium products to our precision techniques, we deliver perfection.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-heart-pulse value-icon"></i>
+                        <h3>Holistic Care</h3>
+                        <p>We believe true beauty radiates from within. Our treatments are designed to nourish both body and soul.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <i class="bi bi-shield-check value-icon"></i>
+                        <h3>Hygiene First</h3>
+                        <p>In our modern world, we maintain rigorous, hospital-grade sterilization protocols for your complete safety.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Journey Timeline -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="text-center mb-5">
+                        <span class="subheading">Our History</span>
+                        <h2>The PARLOUR Journey</h2>
+                    </div>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2011</div>
+                            <h4>The Beginning</h4>
+                            <p>Founded in Kolkata with just 2 styling chairs and a vision to redefine beauty standards.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2015</div>
+                            <h4>Spa Expansion</h4>
+                            <p>Expanded to a full luxury spa suite, introducing authentic Swedish and Aromatherapy massages.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2019</div>
+                            <h4>Award-Winning Excellence</h4>
+                            <p>Recognized as the "Best Luxury Salon" by leading lifestyle magazines for our exceptional bridal artistry.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2023</div>
+                            <h4>10,000+ Happy Clients</h4>
+                            <p>Reached a milestone of serving over ten thousand satisfied clients, building a strong community of beauty enthusiasts.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2026</div>
+                            <h4>Digital Transformation</h4>
+                            <p>Launched our seamless online booking platform and premium membership programs for an elevated client experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Team -->
+    <section class="section-padding" style="background-color: var(--color-bg);">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="subheading">The Experts</span>
+                <h2>Meet Our Creative Team</h2>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sarah Jenkins" class="team-img">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Sarah Jenkins</h4>
+                            <div class="team-title">Creative Director & Head Stylist</div>
+                            <p>15+ years of international experience in advanced hair couture.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Elena Rodriguez" class="team-img">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Elena Rodriguez</h4>
+                            <div class="team-title">Lead Bridal Makeup Artist</div>
+                            <p>Specializes in HD and airbrush makeup for flawless bridal looks.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dr. Maya Patel" class="team-img">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Dr. Maya Patel</h4>
+                            <div class="team-title">Head Dermatologist</div>
+                            <p>Expert in clinical skin therapies, HydraFacial, and anti-aging treatments.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="team-card">
+                        <div class="team-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1588516903720-8ceb67f9ef84?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Nina Kraviz" class="team-img">
+                        </div>
+                        <div class="team-info">
+                            <h4 class="team-name">Nina Kraviz</h4>
+                            <div class="team-title">Master Nail Technician</div>
+                            <p>Renowned for intricate 3D nail art and precision acrylic extensions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919775312160?text=Hello%2C%0A%0AI%20am%20interested%20in%20getting%20a%20professional%20website%20developed%20for%20my%20business.%20I%20have%20reviewed%20your%20work%20and%20would%20like%20to%20discuss%20my%20requirements%2C%20available%20features%2C%20pricing%2C%20and%20the%20development%20process.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20to%20connect.%0A%0AThank%20you." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-brand d-flex align-items-center"><img src="images/logo.svg" alt="Parlour Logo" style="height: 45px; margin-right: 15px;">PARLOUR<span class="text-gold">.</span></a>
+                    <p class="footer-text">India's premier luxury salon and spa destination. Experience beauty and wellness redefined in an opulent, serene environment.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#bridal">Bridal Makeup</a></li>
+                        <li><a href="services.html#hair">Hair Couture</a></li>
+                        <li><a href="services.html#spa">Luxury Spa</a></li>
+                        <li><a href="services.html#skin">Skin Clinic</a></li>
+                        <li><a href="services.html#nails">Nail Artistry</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="bi bi-geo-alt-fill"></i> 123 Luxury Avenue, Kolkata 700135</li>
+                        <li><i class="bi bi-telephone-fill"></i> +91 97753 12160</li>
+                        <li><i class="bi bi-envelope-fill"></i> contact@infotecsys.com</li>
+                        <li><i class="bi bi-clock-fill"></i> Open Daily: 10:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 PARLOUR Salon, Spa & Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

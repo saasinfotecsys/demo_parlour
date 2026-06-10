@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | PARLOUR Luxury Salon & Spa</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            text-align: center;
+        }
+        .service-section {
+            padding: 80px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        .service-section:nth-child(even) {
+            background-color: var(--color-white);
+        }
+        .service-img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            box-shadow: var(--shadow-md);
+        }
+        .service-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+        .service-list li {
+            margin-bottom: 15px;
+            padding-left: 25px;
+            position: relative;
+        }
+        .service-list li::before {
+            content: '•';
+            color: var(--color-primary);
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+    </style>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="images/logo.svg" alt="Parlour Logo" style="height: 35px; margin-right: 10px;">PARLOUR<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-gold" href="contact.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <span class="subheading text-center">Indulge Yourself</span>
+            <h1>Our Signature Services</h1>
+        </div>
+    </header>
+
+    <!-- Services Quick Nav -->
+    <div class="service-tab-nav">
+        <a href="#bridal" class="service-tab-link active">Bridal</a>
+        <a href="#hair" class="service-tab-link">Hair Couture</a>
+        <a href="#spa" class="service-tab-link">Spa</a>
+        <a href="#skin" class="service-tab-link">Skin Clinic</a>
+        <a href="#nails" class="service-tab-link">Nails</a>
+        <a href="#waxing" class="service-tab-link">Waxing</a>
+    </div>
+
+    <!-- Bridal Section -->
+    <section id="bridal" class="service-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <img src="images/bridal.png" alt="Bridal Artistry" class="service-img">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="subheading">The Big Day</span>
+                    <h2>Bridal Artistry</h2>
+                    <p>Your wedding day requires perfection. Our award-winning bridal artists create timeless, elegant looks customized to your features, outfit, and personal style.</p>
+                    <ul class="service-list">
+                        <li>Pre-bridal Skincare & Hair Consultations</li>
+                        <li>High-Definition (HD) & Airbrush Makeup</li>
+                        <li>Advanced Hair Styling & Draping</li>
+                        <li>Destination Wedding Packages</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hair Couture -->
+    <section id="hair" class="service-section">
+        <div class="container">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6 mb-5 mb-lg-0 ps-lg-5">
+                    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hair Couture" class="service-img">
+                </div>
+                <div class="col-lg-6 pe-lg-5">
+                    <span class="subheading">Transformative Style</span>
+                    <h2>Hair Couture</h2>
+                    <p>From precision cuts to advanced balayage techniques, our expert colorists and stylists use premium Olaplex and Kérastase products to ensure your hair is both beautiful and healthy.</p>
+                    <ul class="service-list">
+                        <li>Precision Haircuts & Styling</li>
+                        <li>Balayage, Ombré & Global Coloring</li>
+                        <li>Keratin & Cystine Treatments</li>
+                        <li>Deep Conditioning & Scalp Spas</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Spa -->
+    <section id="spa" class="service-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Spa" class="service-img">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="subheading">Pure Relaxation</span>
+                    <h2>Luxury Spa</h2>
+                    <p>Escape the chaos of the city in our serene spa suites. Our therapists specialize in holistic healing, using essential oils and ancient techniques to restore your inner balance.</p>
+                    <ul class="service-list">
+                        <li>Swedish & Deep Tissue Massages</li>
+                        <li>Aromatherapy Wellness Journeys</li>
+                        <li>Hot Stone Therapy</li>
+                        <li>Body Polishing & Wraps</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skin Clinic -->
+    <section id="skin" class="service-section">
+        <div class="container">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6 mb-5 mb-lg-0 ps-lg-5">
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Skin Clinic" class="service-img">
+                </div>
+                <div class="col-lg-6 pe-lg-5">
+                    <span class="subheading">Flawless Glow</span>
+                    <h2>Skin Clinic</h2>
+                    <p>Experience advanced dermal therapies tailored to your skin type. From deep cleansing to anti-aging, our certified estheticians help you achieve a radiant, youthful complexion.</p>
+                    <ul class="service-list">
+                        <li>Signature HydraFacial MD</li>
+                        <li>Anti-Aging & Brightening Peels</li>
+                        <li>Acne & Scar Reduction Therapy</li>
+                        <li>Under-Eye Pigmentation Correction</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nail Artistry -->
+    <section id="nails" class="service-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nail Artistry" class="service-img">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="subheading">Perfect Digits</span>
+                    <h2>Nail Artistry</h2>
+                    <p>Elevate your look with our premium nail services. Our nail artists specialize in intricate 3D designs, long-lasting gel extensions, and strengthening treatments.</p>
+                    <ul class="service-list">
+                        <li>Gel Manicures & Pedicures</li>
+                        <li>Acrylic & Polygel Extensions</li>
+                        <li>Custom 3D Nail Art & Chrome</li>
+                        <li>Nail Repair & Cuticle Care</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Threading & Waxing -->
+    <section id="waxing" class="service-section">
+        <div class="container">
+            <div class="row align-items-center flex-lg-row-reverse">
+                <div class="col-lg-6 mb-5 mb-lg-0 ps-lg-5">
+                    <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Threading & Waxing" class="service-img">
+                </div>
+                <div class="col-lg-6 pe-lg-5">
+                    <span class="subheading">Smooth & Precise</span>
+                    <h2>Threading & Waxing</h2>
+                    <p>We offer gentle, pain-free hair removal techniques and meticulous threading for perfect arches. We also offer traditional Mehendi artistry for all occasions.</p>
+                    <ul class="service-list">
+                        <li>Full Body & Bikini Waxing</li>
+                        <li>Pain-Free Sugar Waxing</li>
+                        <li>Precision Eyebrow Threading</li>
+                        <li>Bridal & Traditional Mehendi</li>
+                    </ul>
+                    <a href="pricing.html" class="btn btn-outline-gold mt-3">View Pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919775312160?text=Hello%2C%0A%0AI%20am%20interested%20in%20getting%20a%20professional%20website%20developed%20for%20my%20business.%20I%20have%20reviewed%20your%20work%20and%20would%20like%20to%20discuss%20my%20requirements%2C%20available%20features%2C%20pricing%2C%20and%20the%20development%20process.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20to%20connect.%0A%0AThank%20you." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-brand d-flex align-items-center"><img src="images/logo.svg" alt="Parlour Logo" style="height: 45px; margin-right: 15px;">PARLOUR<span class="text-gold">.</span></a>
+                    <p class="footer-text">India's premier luxury salon and spa destination. Experience beauty and wellness redefined in an opulent, serene environment.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#bridal">Bridal Makeup</a></li>
+                        <li><a href="services.html#hair">Hair Couture</a></li>
+                        <li><a href="services.html#spa">Luxury Spa</a></li>
+                        <li><a href="services.html#skin">Skin Clinic</a></li>
+                        <li><a href="services.html#nails">Nail Artistry</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="bi bi-geo-alt-fill"></i> 123 Luxury Avenue, Kolkata 700135</li>
+                        <li><i class="bi bi-telephone-fill"></i> +91 97753 12160</li>
+                        <li><i class="bi bi-envelope-fill"></i> contact@infotecsys.com</li>
+                        <li><i class="bi bi-clock-fill"></i> Open Daily: 10:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 PARLOUR Salon, Spa & Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | PARLOUR Luxury Salon & Spa</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 150px 0 80px;
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            text-align: center;
+        }
+        .pricing-card {
+            background: var(--color-white);
+            border: 1px solid rgba(0,0,0,0.05);
+            padding: 40px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition-smooth);
+            height: 100%;
+            position: relative;
+        }
+        .pricing-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-md);
+        }
+        .pricing-card.premium {
+            background: var(--color-dark);
+            color: var(--color-white);
+            border: 1px solid var(--color-primary);
+        }
+        .pricing-card.premium h3, .pricing-card.premium p {
+            color: var(--color-white);
+        }
+        .pricing-card.premium .price {
+            color: var(--color-primary);
+        }
+        .pricing-card.premium .pricing-list li {
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .price {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            color: var(--color-secondary);
+            font-weight: 700;
+            margin: 20px 0;
+            line-height: 1;
+        }
+        .price span {
+            font-size: 1.2rem;
+            color: var(--color-text-light);
+            font-family: var(--font-body);
+            font-weight: 400;
+        }
+        .pricing-list {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+            text-align: left;
+        }
+        .pricing-list li {
+            padding: 15px 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            align-items: center;
+        }
+        .pricing-list li i {
+            color: var(--color-primary);
+            margin-right: 15px;
+            font-size: 1.2rem;
+        }
+        .popular-badge {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--color-primary);
+            color: var(--color-white);
+            padding: 5px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+    </style>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top scrolled">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html"><img src="images/logo.svg" alt="Parlour Logo" style="height: 35px; margin-right: 10px;">PARLOUR<span class="brand-dot">.</span></a>
+            <button class="navbar-toggler navbar-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn btn-gold" href="contact.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <span class="subheading text-center">Transparent Luxury</span>
+            <h1>Service Packages</h1>
+        </div>
+    </header>
+
+    <section class="section-padding" style="background-color: var(--color-bg);">
+        <div class="container">
+            
+            <div class="row gy-5">
+                <!-- Essential Tier -->
+                <div class="col-lg-4">
+                    <div class="pricing-card">
+                        <h3>Essential Beauty</h3>
+                        <p>Perfect for your regular grooming and maintenance needs.</p>
+                        <div class="price">₹3,500<span> / session</span></div>
+                        <ul class="pricing-list">
+                            <li><i class="bi bi-check2"></i> Classic Haircut & Styling</li>
+                            <li><i class="bi bi-check2"></i> Signature Hair Spa</li>
+                            <li><i class="bi bi-check2"></i> Essential Facial Cleanup</li>
+                            <li><i class="bi bi-check2"></i> Classic Manicure</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-gold w-100">Book Essential</a>
+                    </div>
+                </div>
+
+                <!-- Signature Tier (Popular) -->
+                <div class="col-lg-4">
+                    <div class="pricing-card premium mt-lg-n4 mb-lg-n4">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>PARLOUR Signature</h3>
+                        <p>A comprehensive indulgence for a complete transformation.</p>
+                        <div class="price">₹8,900<span> / session</span></div>
+                        <ul class="pricing-list">
+                            <li><i class="bi bi-check2"></i> Advanced Restyle Cut & Color</li>
+                            <li><i class="bi bi-check2"></i> Olaplex Treatment</li>
+                            <li><i class="bi bi-check2"></i> Deep Cleansing HydraFacial</li>
+                            <li><i class="bi bi-check2"></i> Luxury Spa Pedicure</li>
+                            <li><i class="bi bi-check2"></i> 30-min Swedish Back Massage</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-gold w-100">Book Signature</a>
+                    </div>
+                </div>
+
+                <!-- Elite Tier -->
+                <div class="col-lg-4">
+                    <div class="pricing-card">
+                        <h3>Elite Wellness</h3>
+                        <p>The absolute pinnacle of luxury spa and beauty care.</p>
+                        <div class="price">₹15,000<span> / day pass</span></div>
+                        <ul class="pricing-list">
+                            <li><i class="bi bi-check2"></i> Keratin / Smoothening Treatment</li>
+                            <li><i class="bi bi-check2"></i> Advanced Anti-Aging Facial</li>
+                            <li><i class="bi bi-check2"></i> 90-min Full Body Aromatherapy</li>
+                            <li><i class="bi bi-check2"></i> Body Scrub & Polishing</li>
+                            <li><i class="bi bi-check2"></i> Complimentary Champagne</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline-gold w-100">Book Elite</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Detailed Pricing Accordion -->
+            <div class="row mt-5 pt-5">
+                <div class="col-lg-10 offset-lg-1">
+                    <div class="text-center mb-5">
+                        <span class="subheading">A La Carte</span>
+                        <h2>Detailed Pricing</h2>
+                    </div>
+
+                    <div class="accordion pricing-accordion" id="pricingAccordion">
+                        <!-- Hair Services -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#hairPricing">
+                                    Hair Couture & Styling
+                                </button>
+                            </h2>
+                            <div id="hairPricing" class="accordion-collapse collapse show" data-bs-parent="#pricingAccordion">
+                                <div class="accordion-body">
+                                    <ul class="pricing-list-detailed">
+                                        <li><span>Classic Haircut (Stylist)</span><span>₹ 800</span></li>
+                                        <li><span>Restyle Haircut (Senior Stylist)</span><span>₹ 1,500</span></li>
+                                        <li><span>Global Hair Color</span><span>Starting ₹ 3,500</span></li>
+                                        <li><span>Balayage / Ombré</span><span>Starting ₹ 5,500</span></li>
+                                        <li><span>Keratin / Cystine Treatment</span><span>Starting ₹ 6,000</span></li>
+                                        <li><span>Olaplex Standalone Treatment</span><span>₹ 3,000</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Skin & Facial -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#skinPricing">
+                                    Skin Clinic & Facials
+                                </button>
+                            </h2>
+                            <div id="skinPricing" class="accordion-collapse collapse" data-bs-parent="#pricingAccordion">
+                                <div class="accordion-body">
+                                    <ul class="pricing-list-detailed">
+                                        <li><span>Essential Cleanup</span><span>₹ 1,200</span></li>
+                                        <li><span>Signature HydraFacial MD</span><span>₹ 4,500</span></li>
+                                        <li><span>Anti-Aging Gold Facial</span><span>₹ 3,800</span></li>
+                                        <li><span>Acne Reduction Peel</span><span>₹ 2,500</span></li>
+                                        <li><span>Under-Eye Treatment</span><span>₹ 1,500</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Waxing & Threading -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#waxPricing">
+                                    Waxing & Threading
+                                </button>
+                            </h2>
+                            <div id="waxPricing" class="accordion-collapse collapse" data-bs-parent="#pricingAccordion">
+                                <div class="accordion-body">
+                                    <ul class="pricing-list-detailed">
+                                        <li><span>Eyebrow Threading</span><span>₹ 100</span></li>
+                                        <li><span>Upper Lip / Chin Threading</span><span>₹ 50</span></li>
+                                        <li><span>Full Arms Waxing (Rica)</span><span>₹ 600</span></li>
+                                        <li><span>Full Legs Waxing (Rica)</span><span>₹ 800</span></li>
+                                        <li><span>Full Body Waxing</span><span>₹ 2,500</span></li>
+                                        <li><span>Bikini Waxing</span><span>₹ 1,200</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nails -->
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#nailPricing">
+                                    Nail Artistry
+                                </button>
+                            </h2>
+                            <div id="nailPricing" class="accordion-collapse collapse" data-bs-parent="#pricingAccordion">
+                                <div class="accordion-body">
+                                    <ul class="pricing-list-detailed">
+                                        <li><span>Classic Manicure / Pedicure</span><span>₹ 600 / ₹ 800</span></li>
+                                        <li><span>Spa Manicure / Pedicure</span><span>₹ 1,200 / ₹ 1,500</span></li>
+                                        <li><span>Gel Polish Application</span><span>₹ 900</span></li>
+                                        <li><span>Acrylic / Polygel Extensions</span><span>Starting ₹ 2,500</span></li>
+                                        <li><span>Custom 3D Nail Art</span><span>₹ 200 per nail</span></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 pt-4">
+                <p class="text-muted">Prices are exclusive of 18% GST. A la carte services are available upon request.<br>Please contact our concierge for bespoke bridal packages.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919775312160?text=Hello%2C%0A%0AI%20am%20interested%20in%20getting%20a%20professional%20website%20developed%20for%20my%20business.%20I%20have%20reviewed%20your%20work%20and%20would%20like%20to%20discuss%20my%20requirements%2C%20available%20features%2C%20pricing%2C%20and%20the%20development%20process.%0A%0APlease%20let%20me%20know%20a%20convenient%20time%20to%20connect.%0A%0AThank%20you." class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row gy-5">
+                <div class="col-lg-4 col-md-6">
+                    <a href="index.html" class="footer-brand d-flex align-items-center"><img src="images/logo.svg" alt="Parlour Logo" style="height: 45px; margin-right: 15px;">PARLOUR<span class="text-gold">.</span></a>
+                    <p class="footer-text">India's premier luxury salon and spa destination. Experience beauty and wellness redefined in an opulent, serene environment.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html#bridal">Bridal Makeup</a></li>
+                        <li><a href="services.html#hair">Hair Couture</a></li>
+                        <li><a href="services.html#spa">Luxury Spa</a></li>
+                        <li><a href="services.html#skin">Skin Clinic</a></li>
+                        <li><a href="services.html#nails">Nail Artistry</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-links footer-contact">
+                        <li><i class="bi bi-geo-alt-fill"></i> 123 Luxury Avenue, Kolkata 700135</li>
+                        <li><i class="bi bi-telephone-fill"></i> +91 97753 12160</li>
+                        <li><i class="bi bi-envelope-fill"></i> contact@infotecsys.com</li>
+                        <li><i class="bi bi-clock-fill"></i> Open Daily: 10:00 AM - 9:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 PARLOUR Salon, Spa & Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
