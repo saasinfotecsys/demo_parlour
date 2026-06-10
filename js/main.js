@@ -52,6 +52,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         setTimeout(() => {
                             item.style.display = 'none';
                         }, 300);
+                    }
                 });
             });
         });
